@@ -2,8 +2,8 @@
 
 Production-ready marketing website for **Heliora Energy** ("Power from the Sun.
 Engineered to Last."): residential, commercial and industrial solar
-installation, battery storage, maintenance plans, projects, an MDX blog, a
-savings calculator, and multi-step quote / plan-request forms with email
+installation, battery storage, maintenance plans, projects, an MDX blog,
+and multi-step quote / plan-request forms with email
 notifications and a Zoho SalesIQ live chat widget on every page.
 
 ## Tech stack
@@ -19,7 +19,6 @@ notifications and a Zoho SalesIQ live chat widget on every page.
 - **Route Handlers** (`app/api/quote`, `app/api/maintenance`) with honeypot +
   in-memory rate limiting; email via **Resend** (`lib/email.ts`)
 - **next/image**, **next/font** (Sora headings, Inter body), **lucide-react**
-- **Recharts** for the calculator's 25-year projection
 - **MDX blog** via `next-mdx-remote` + frontmatter (`content/posts/*.mdx`)
 
 ## Getting started
@@ -49,9 +48,9 @@ See `.env.example`. Summary:
 
 ```
 /app            Routes, layouts, route handlers, sitemap/robots, OG image
-/components     ui/ layout/ sections/ forms/ calculator/ projects/ blog/ integrations/
+/components     ui/ layout/ sections/ forms/ projects/ blog/ integrations/
 /content        Typed content: services, projects, testimonials, faqs, plans, posts/*.mdx
-/lib            utils, calculator (documented formula), validators, email, rate-limit, blog, seo
+/lib            utils, validators, email, rate-limit, blog, seo
 /config         siteConfig.ts (branding/contact/currency), navigation.ts
 /public         logo.svg, logo-dark.svg
 /styles         globals.css — design tokens + Tailwind theme
@@ -72,8 +71,6 @@ See `.env.example`. Summary:
   (`title`, `description`, `date`, `category`, `author`, `image`, `imageAlt`).
 - **Colours/fonts:** tokens in `styles/globals.css` (`:root` variables +
   Tailwind `@theme`); fonts in `app/layout.tsx`.
-- **Calculator assumptions** (tariff, export rate, cost/kW, incentive %,
-  sun-hour presets): `lib/calculator.ts` — the formula is documented there.
 - **Logo:** `components/layout/Logo.tsx` (inline SVG, light/dark via
   `currentColor`), `public/logo.svg` / `public/logo-dark.svg`, favicon
   `app/icon.svg`, OG image generated in `app/opengraph-image.tsx`.
@@ -105,11 +102,11 @@ rendered once in `app/layout.tsx` using `next/script` (`afterInteractive`):
   client navigation; nothing runs during SSR)
 - The widget code comes from `NEXT_PUBLIC_ZOHO_SALESIQ_WIDGET_CODE`, falling
   back to `siteConfig.zohoSalesIQ.widgetCode`
-  (`siqb7aab2156c264a9a30f4a6e1db28bf6d`).
+  (`siqe59c46855f4a2c02a1f9e52260712958c38653fd6f637a218f77dc91bed7d504`).
 - `window.$zoho` is typed in `global.d.ts`.
-- The mobile floating WhatsApp / "Get a Quote" buttons sit **bottom-left**
-  (`components/layout/FloatingActions.tsx`) so they never overlap the
-  SalesIQ widget (bottom-right). The cookie banner is also offset on mobile.
+- There are no floating WhatsApp / "Get a Quote" buttons (removed at the
+  owner's request), so the SalesIQ widget needs no offset. The cookie
+  banner is offset on mobile.
 - The widget is treated as functional: it loads even if optional cookies are
   declined, and the Privacy Policy discloses Zoho SalesIQ.
 
@@ -156,8 +153,8 @@ new code. **To remove it:** delete `<ZohoSalesIQ />` from `app/layout.tsx`
   interactive); same APIs/variants, easy to replace with CLI-generated ones.
 - **Blog** uses `next-mdx-remote` so posts live in `content/posts/` as the
   brief specified, instead of route-segment MDX.
-- **Currency/locale** default to USD/en in `siteConfig.ts`; calculator
-  assumptions are US-flavoured placeholders — tune to your market.
+- **Currency/locale** default to USD/en in `siteConfig.ts` — tune to
+  your market.
 - **Map** on `/contact` is a Google Maps embed placeholder (Austin, TX) —
   set `siteConfig.contact.mapEmbedUrl` to the real location.
 - Partner strip uses placeholder brand names as text logos.

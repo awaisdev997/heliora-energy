@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { mainNav } from "@/config/navigation";
 import { siteConfig } from "@/config/siteConfig";
 import { Button } from "@/components/ui/button";
@@ -59,13 +59,6 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-1.5">
-          <a
-            href={siteConfig.contact.phoneHref}
-            className="mr-1 hidden items-center gap-2 text-sm font-semibold text-navy-900 hover:text-orange-500 lg:inline-flex dark:text-white"
-          >
-            <Phone className="size-4 text-amber-500" aria-hidden />
-            {siteConfig.contact.phone}
-          </a>
           <ThemeToggle />
           <Button asChild className="hidden sm:inline-flex">
             <Link href="/contact">Get a Free Quote</Link>
@@ -126,13 +119,6 @@ export function Navbar() {
                       Get a Free Quote
                     </Link>
                   </Button>
-                  <a
-                    href={siteConfig.contact.phoneHref}
-                    className="flex items-center justify-center gap-2 text-sm font-semibold text-navy-900 dark:text-white"
-                  >
-                    <Phone className="size-4 text-amber-500" aria-hidden />
-                    {siteConfig.contact.phone}
-                  </a>
                 </div>
               </Dialog.Content>
             </Dialog.Portal>

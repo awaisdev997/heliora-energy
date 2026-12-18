@@ -15,7 +15,7 @@ export const faqs: Faq[] = [
     category: "Costs & savings",
     question: "How much will I actually save?",
     answer:
-      "Most homes offset 60–90% of their daytime electricity, and with a battery that can rise above 80% of total usage. Use our savings calculator for an estimate based on your bill and roof, then we'll model it precisely from a year of your usage data during the survey.",
+      "Most homes offset 60–90% of their daytime electricity, and with a battery that can rise above 80% of total usage. We'll model it precisely from a year of your usage data during the free survey.",
   },
   {
     category: "Costs & savings",

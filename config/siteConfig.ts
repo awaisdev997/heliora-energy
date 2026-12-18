@@ -73,7 +73,7 @@ export const siteConfig = {
     /** Widget code from the Zoho SalesIQ embed; override via env var. */
     widgetCode:
       process.env.NEXT_PUBLIC_ZOHO_SALESIQ_WIDGET_CODE ??
-      "siqb7aab2156c264a9a30f4a6e1db28bf6d",
+      "siqe59c46855f4a2c02a1f9e52260712958c38653fd6f637a218f77dc91bed7d504",
   },
 } as const;
 

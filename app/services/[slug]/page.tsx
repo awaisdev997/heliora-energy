@@ -96,7 +96,7 @@ export default async function ServicePage({
               variant="outline"
               className="border-white/40 text-white hover:border-amber-500 hover:text-white"
             >
-              <Link href="/calculator">Estimate my savings</Link>
+              <Link href="/projects">See recent projects</Link>
             </Button>
           </div>
         </div>

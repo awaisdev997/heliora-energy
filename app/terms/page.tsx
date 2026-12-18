@@ -20,7 +20,7 @@ export default function TermsPage() {
       </p>
       <h2>Quotes &amp; estimates</h2>
       <p>
-        Website calculator results and indicative prices are estimates only.
+        Indicative prices shown on this website are estimates only.
         A binding price is provided in a written, fixed quote after a site
         survey, valid for the period stated on it. Generation and savings
         forecasts are modelled estimates, not guarantees, unless a written

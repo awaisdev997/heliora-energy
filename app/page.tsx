@@ -2,7 +2,6 @@ import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { ServicesOverview } from "@/components/sections/ServicesOverview";
 import { HowItWorks } from "@/components/sections/HowItWorks";
-import { CalculatorTeaser } from "@/components/sections/CalculatorTeaser";
 import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
 import { Testimonials, Stars } from "@/components/sections/Testimonials";
 import { PartnerLogos } from "@/components/sections/PartnerLogos";
@@ -49,7 +48,6 @@ export default function HomePage() {
           </p>
         </div>
       </section>
-      <CalculatorTeaser />
       <FeaturedProjects />
       <Testimonials />
       <PartnerLogos />

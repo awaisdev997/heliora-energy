@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Calculator, ShieldCheck, Star } from "lucide-react";
+import { ArrowRight, LayoutGrid, ShieldCheck, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/siteConfig";
 
@@ -47,8 +47,8 @@ export function Hero() {
               variant="outline"
               className="border-white/40 text-white hover:border-amber-500 hover:text-white"
             >
-              <Link href="/calculator">
-                <Calculator aria-hidden /> Calculate Savings
+              <Link href="/services">
+                <LayoutGrid aria-hidden /> Explore Services
               </Link>
             </Button>
           </div>

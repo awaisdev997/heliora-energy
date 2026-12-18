@@ -41,11 +41,7 @@ export default function FaqPage() {
             <Link href="/contact" className="font-semibold text-orange-500 underline">
               Ask us anything
             </Link>{" "}
-            — or try the{" "}
-            <Link href="/calculator" className="font-semibold text-orange-500 underline">
-              savings calculator
-            </Link>
-            .
+.
           </p>
         </div>
       </section>

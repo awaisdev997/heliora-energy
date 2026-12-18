@@ -7,7 +7,6 @@ import { JsonLd } from "@/components/JsonLd";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CookieConsent } from "@/components/layout/CookieConsent";
-import { FloatingActions } from "@/components/layout/FloatingActions";
 import { ZohoSalesIQ } from "@/components/integrations/ZohoSalesIQ";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -62,7 +61,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
-        <FloatingActions />
         <CookieConsent />
         <ZohoSalesIQ />
       </body>
