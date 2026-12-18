@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" role="img" aria-label="Heliora Energy">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB020"/><stop offset="100%" stop-color="#FF7A1A"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 40a18 18 0 0 1 36 0Z" fill="url(#sun)"/>
+  <path d="M29 15 19.5 32H26l-2.8 10L34 25h-7Z" fill="#0B1F3A"/>
+  <g stroke="#0B1F3A" stroke-width="2.6" stroke-linecap="round">
+    <path d="M4 46h44"/><path d="M13 46v5M26 46v5M39 46v5"/>
+  </g>
+  <text x="58" y="38" font-family="Sora, Arial, sans-serif" font-size="24" font-weight="700" fill="#0B1F3A">Heliora <tspan fill="#FF7A1A">Energy</tspan></text>
+</svg>
