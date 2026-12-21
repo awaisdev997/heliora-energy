@@ -75,6 +75,13 @@ export const siteConfig = {
       process.env.NEXT_PUBLIC_ZOHO_SALESIQ_WIDGET_CODE ??
       "siqe59c46855f4a2c02a1f9e52260712958c38653fd6f637a218f77dc91bed7d504",
   },
+
+  zohoPageSense: {
+    /** Zoho PageSense experiment snippet URL; override via env var. */
+    snippetUrl:
+      process.env.NEXT_PUBLIC_ZOHO_PAGESENSE_SNIPPET_URL ??
+      "https://cdn.pagesense.io/js/intefig/e0d7f5fdfdf640cf8b5a4e5eae0f349f.js",
+  },
 } as const;
 
 export type SiteConfig = typeof siteConfig;

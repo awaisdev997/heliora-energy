@@ -36,6 +36,14 @@ export default function PrivacyPage() {
           site to function, your cookie-consent choice, and — only with your
           consent — optional analytics cookies.
         </li>
+        <li>
+          <strong>Experiment data:</strong> we use{" "}
+          <strong>Zoho PageSense</strong> (Zoho Corporation) to run A/B tests
+          and measure how visitors use our pages, so we can improve the site.
+          PageSense may set cookies and collect usage data such as pages
+          viewed and interactions, processed by Zoho on our behalf under its
+          own privacy terms.
+        </li>
       </ul>
       <h2>How we use it</h2>
       <ul>
@@ -55,7 +63,8 @@ export default function PrivacyPage() {
       <h2>Sharing</h2>
       <p>
         We share data only with processors who help us operate: Zoho SalesIQ
-        (live chat), our email provider (form notifications), and — where
+        (live chat), Zoho PageSense (website experiments and analytics), our
+        email provider (form notifications), and — where
         needed for your installation — utilities and permitting authorities.
       </p>
       <h2>Retention &amp; your rights</h2>

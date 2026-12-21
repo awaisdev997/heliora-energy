@@ -40,6 +40,7 @@ See `.env.example`. Summary:
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Canonical/OG/sitemap base URL |
 | `NEXT_PUBLIC_ZOHO_SALESIQ_WIDGET_CODE` | SalesIQ widget code (defaults to the code in `config/siteConfig.ts`) |
+| `NEXT_PUBLIC_ZOHO_PAGESENSE_SNIPPET_URL` | PageSense snippet URL (defaults to the URL in `config/siteConfig.ts`) |
 | `RESEND_API_KEY` | Enables real email sending; without it, form submissions are logged to the server console and still succeed (dev-friendly) |
 | `EMAIL_FROM` | Verified Resend sender, e.g. `Heliora Energy <quotes@yourdomain.com>` |
 | `EMAIL_TO` | Inbox receiving quote / plan requests |
@@ -113,6 +114,22 @@ rendered once in `app/layout.tsx` using `next/script` (`afterInteractive`):
 **To change the widget:** set `NEXT_PUBLIC_ZOHO_SALESIQ_WIDGET_CODE` to the
 new code. **To remove it:** delete `<ZohoSalesIQ />` from `app/layout.tsx`
 (and optionally the component + env var).
+
+## Zoho PageSense experiments
+
+Embedded on **every page** via `components/integrations/ZohoPageSense.tsx`,
+rendered once in `app/layout.tsx` using `next/script`
+(`beforeInteractive`, so it lands in the `<head>` as PageSense requires):
+
+- Snippet: `<Script id="zoho-pagesense" src="https://cdn.pagesense.io/js/intefig/e0d7f5fdfdf640cf8b5a4e5eae0f349f.js">`
+  (`next/script` de-duplicates by id, so no double-load on client navigation)
+- The snippet URL comes from `NEXT_PUBLIC_ZOHO_PAGESENSE_SNIPPET_URL`,
+  falling back to `siteConfig.zohoPageSense.snippetUrl`.
+- The Privacy Policy discloses Zoho PageSense.
+
+**To change the snippet:** set `NEXT_PUBLIC_ZOHO_PAGESENSE_SNIPPET_URL` to
+the new URL. **To remove it:** delete `<ZohoPageSense />` from
+`app/layout.tsx` (and optionally the component + env var).
 
 ## Forms & email
 
